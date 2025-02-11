@@ -1,5 +1,5 @@
 Welcome to the Photo-Collector wiki!
 
-- [api 통신 성능 개선](https://github.com/f-lab-edu/Photo-Collector/wiki/api-%ED%86%B5%EC%8B%A0-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
+- [async로 api 통신 성능 개선](https://github.com/f-lab-edu/Photo-Collector/wiki/aync%EB%A1%9C-api-%ED%86%B5%EC%8B%A0-%EC%84%B1%EB%8A%A5-%EA%B0%9C%EC%84%A0)
 
-- [타이핑 이벤트 핸들링](https://github.com/f-lab-edu/Photo-Collector/wiki/%ED%83%80%EC%9D%B4%ED%95%91-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%ED%95%B8%EB%93%A4%EB%A7%81)
+- [debounce로 타이핑 이벤트 핸들링](https://github.com/f-lab-edu/Photo-Collector/wiki/Debounce-%EB%A1%9C-%ED%83%80%EC%9D%B4%ED%95%91-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%ED%95%B8%EB%93%A4%EB%A7%81)

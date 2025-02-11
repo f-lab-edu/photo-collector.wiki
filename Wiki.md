@@ -1,1 +1,0 @@
-# Photo-Collector Trouble Shooting

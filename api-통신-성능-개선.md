@@ -20,6 +20,8 @@
 
 * `Deffered`를 반환하는 `async`의 구동 방식을 알게 되어, 반환값이 있는 비동기 통신 시 Non-Blocking 병렬 처리한 `awaitAll()`로 한 번에 채워진 list를 가져올 수 있었다.
 
+<br>
+
 ```
     private suspend fun getSearchPhotos(query: String, page: Int, perPage: Int): List<UiItem> {
         return coroutineScope {
